@@ -37,7 +37,7 @@ jobs:
 
             -   name: Install dependencies
                 run: |
-                    composer update --${{ matrix.stability }} --prefer-dist --no-interaction
+                    composer update --${{ matrix.stability }} --prefer-dist --no-interaction --ignore-platform-req=php+
 
             -   name: List Installed Dependencies
                 run: composer show -D
