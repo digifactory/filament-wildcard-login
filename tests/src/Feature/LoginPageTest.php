@@ -29,7 +29,7 @@ it('can see password field is not required', function () {
     $component = Livewire::test(Login::class);
 
     $this->assertStringContainsString(
-        '<input autocomplete="current-password" id="form.password" wire:model="data.password" x-bind:type="isPasswordRevealed ? \'text\' : \'password\'" class="fi-input fi-revealable" />',
+        '<input autocomplete="current-password" id="form.password" type="password" wire:model.fill="data.password" x-bind:type="isPasswordRevealed ? \'text\' : \'password\'" class="fi-input fi-revealable" />',
         Str::of($component->html())->replace(PHP_EOL, '')->toString(),
     );
 });
